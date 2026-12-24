@@ -661,7 +661,7 @@ def get_uptime():
 
 # ===== DEFAULTS (safe for public source) =====
 # 0 / empty = no one is owner until first /start claims it, or env/Host Config sets it.
-TOKEN = os.environ.get('BOT_TOKEN', '9088941261:AAFDEmu1-ssstW75YqJDUm8fkcms3B5zyXE').strip()
+TOKEN = os.environ.get('BOT_TOKEN', '9138312263:AAFSNz1KfPPtOY7mDVqlJe4ac-pPud7LQkA').strip()
 if not TOKEN:
     raise RuntimeError('BOT_TOKEN is missing. Set a valid Telegram bot token in the host environment.')
 DEFAULT_OWNER_ID = int(os.environ.get('OWNER_ID', '8978547977') or 0)
